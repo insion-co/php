@@ -12,8 +12,8 @@
       }
     }
   },
-  "originGitCommit": "63a7eb88bbce4968dc6d66ccc0f8bcc13f91ec39",
+  "originGitCommit": "aba630548296fa63a53eb529038242f10b1e92e2",
   "originGitCommitIsDirty": true,
   "invokedBy": "manual",
-  "requestedVersion": "1.0.4"
+  "requestedVersion": "1.1.0"
 }
